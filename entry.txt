@@ -1,0 +1,1 @@
+The migration ran fine. It just also deleted the users table, which, in retrospect, was doing most of the work.
